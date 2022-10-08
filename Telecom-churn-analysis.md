@@ -185,7 +185,7 @@ csc['Churn'].value_counts().plot(kind  = 'bar' , color  = ['skyblue' , 'pink'])
 
 sns.pairplot(data  =  data  , hue = 'Churn')
 
-![image](https://user-images.githubusercontent.com/71039266/194722616-7f84aa2e-55ab-4872-ad82-822cdc663a46.png)
+                              ![image](https://user-images.githubusercontent.com/71039266/194722616-7f84aa2e-55ab-4872-ad82-822cdc663a46.png)
 
 
 
